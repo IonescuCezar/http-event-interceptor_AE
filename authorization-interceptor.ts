@@ -1,6 +1,6 @@
-export const authInterceptorFn: HttpInterceptorFn = (request, next) => {
-  const authService = inject(AuthService);
-  const token = authService.getToken();
+export const authorizationInterceptorFn: HttpInterceptorFn = (request, next) => {
+  const authorizationService = inject(AuthorizationService);
+  const token = authorizationService.getToken();
 
   if (token) {
     const transformedRequest = request.clone({
