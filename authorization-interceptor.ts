@@ -1,4 +1,4 @@
-export const authorizationInterceptorFn: HttpInterceptorFn = (request, next) => {
+export const authorizationInterceptor: HttpInterceptorFn = (request, next) => {
   const authorizationService = inject(AuthorizationService);
   const token = authorizationService.getToken();
 
