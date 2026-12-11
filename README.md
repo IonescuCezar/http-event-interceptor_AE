@@ -1,3 +1,6 @@
+**Description:** <br>
+Code interceptors (HttpClient feature) found in Angular applications
+
 Tech: Angular, TypeScript<br>
 
 **Sources of learning:** <br>
